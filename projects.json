@@ -1,0 +1,62 @@
+[
+  {
+    "id": "esp32-robot",
+    "title": "ESP32 Robot",
+    "description": "ESP32 mikrokontrolleri asosida qurilgan, WiFi orqali masofadan boshqariladigan aqlli robot. Real-time sensor ma'lumotlarini uzatadi.",
+    "image": "circuit",
+    "tech": ["ESP32", "C++", "WiFi", "PCB"],
+    "github": "#",
+    "demo": "#",
+    "status": "01 / Robotics"
+  },
+  {
+    "id": "ball-tracking-robot",
+    "title": "Ball Tracking Robot",
+    "description": "OpenCV yordamida real vaqt rejimida to'pni aniqlaydigan, rangi va harakati bo'yicha kuzatib boradigan robot tizimi.",
+    "image": "vision",
+    "tech": ["Python", "OpenCV", "Arduino", "Computer Vision"],
+    "github": "#",
+    "demo": "#",
+    "status": "02 / Computer Vision"
+  },
+  {
+    "id": "sumo-robot",
+    "title": "Sumo Robot",
+    "description": "VL53L0X masofa sensorlari yordamida raqibni aniqlaydigan va ringdan chiqarib yuboradigan musobaqabop sumo-robot.",
+    "image": "sensor",
+    "tech": ["Arduino", "VL53L0X", "Motor Driver", "C++"],
+    "github": "#",
+    "demo": "#",
+    "status": "03 / Robotics"
+  },
+  {
+    "id": "ai-object-detection",
+    "title": "AI Object Detection",
+    "description": "Python va Computer Vision texnologiyalari asosida qurilgan real vaqt obyekt aniqlash va klassifikatsiya tizimi.",
+    "image": "ai",
+    "tech": ["Python", "TensorFlow", "OpenCV", "AI"],
+    "github": "#",
+    "demo": "#",
+    "status": "04 / AI / ML"
+  },
+  {
+    "id": "smart-iot-system",
+    "title": "Smart IoT System",
+    "description": "ESP32 va WiFi orqali boshqariladigan, uy-joy avtomatlashtirish uchun mo'ljallangan aqlli IoT qurilmalar tizimi.",
+    "image": "iot",
+    "tech": ["ESP32", "IoT", "MQTT", "WiFi"],
+    "github": "#",
+    "demo": "#",
+    "status": "05 / IoT"
+  },
+  {
+    "id": "3d-printed-projects",
+    "title": "3D Printed Projects",
+    "description": "3D printer yordamida ishlab chiqarilgan robot korpuslari, mexanik detallari va prototiplar to'plami.",
+    "image": "print",
+    "tech": ["3D Printing", "CAD", "PLA", "Prototyping"],
+    "github": "#",
+    "demo": "#",
+    "status": "06 / Hardware"
+  }
+]

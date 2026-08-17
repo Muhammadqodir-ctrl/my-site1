@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Muhammadqodir Moydinov — Robotics Developer</title>
+<meta name="description" content="Muhammadqodir Moydinov — Robotics Developer, Programmer va Electronics Enthusiast. Arduino, ESP32, Python, OpenCV va AI loyihalari.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ PRELOADER ============ -->
+<div class="preloader" id="preloader">
+  <div class="preloader-inner">
+    <svg class="preloader-chip" viewBox="0 0 100 100" fill="none">
+      <rect x="30" y="30" width="40" height="40" rx="4" stroke="currentColor" stroke-width="2"/>
+      <path class="pin" d="M40 30V16M50 30V16M60 30V16M40 70V84M50 70V84M60 70V84M30 40H16M30 50H16M30 60H16M70 40H84M70 50H84M70 60H84" stroke="currentColor" stroke-width="2"/>
+    </svg>
+    <div class="preloader-text"><span id="preload-percent">00</span><span class="dim">%</span></div>
+    <div class="preloader-caption">initializing_system<span class="blink">_</span></div>
+  </div>
+</div>
+
+<!-- ============ FIXED CIRCUIT BACKGROUND ============ -->
+<div class="circuit-bg" aria-hidden="true">
+  <svg viewBox="0 0 1440 1000" preserveAspectRatio="xMidYMid slice">
+    <g class="trace-group">
+      <path class="trace" d="M0,120 H260 L300,160 V320 L360,380 H720" />
+      <path class="trace" d="M1440,240 H1120 L1080,280 V520 L1020,580 H600" />
+      <path class="trace" d="M0,620 H180 L220,660 V820 L280,880 H640" />
+      <path class="trace" d="M1440,760 H1200 L1160,800 V920 L1100,980 H760" />
+      <path class="trace" d="M180,0 V140 L220,180 H480 L520,220 V420" />
+      <path class="trace" d="M1260,1000 V860 L1220,820 H960 L920,780 V560" />
+    </g>
+    <g class="node-group">
+      <circle class="node" cx="720" cy="380" r="4"/>
+      <circle class="node" cx="600" cy="580" r="4"/>
+      <circle class="node" cx="640" cy="880" r="4"/>
+      <circle class="node" cx="760" cy="980" r="4"/>
+      <circle class="node" cx="520" cy="420" r="4"/>
+      <circle class="node" cx="920" cy="560" r="4"/>
+    </g>
+  </svg>
+</div>
+
+<!-- ============ NAVBAR ============ -->
+<header class="navbar" id="navbar">
+  <div class="nav-inner">
+    <a href="#home" class="logo">
+      <span class="logo-hex">MM</span>
+      <span class="logo-text">Moydinov<span class="accent">.</span></span>
+    </a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="nav-link active" data-nav>Home</a>
+      <a href="#about" class="nav-link" data-nav>About</a>
+      <a href="#projects" class="nav-link" data-nav>Projects</a>
+      <a href="#journey" class="nav-link" data-nav>Journey</a>
+      <a href="#github" class="nav-link" data-nav>GitHub</a>
+      <a href="#contact" class="nav-link" data-nav>Contact</a>
+    </nav>
+    <a href="#contact" class="btn btn-ghost nav-cta">Let's talk</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero" id="home">
+  <div class="hero-grid">
+    <div class="hero-content">
+      <p class="eyebrow reveal"><span class="status-dot"></span> Available for robotics &amp; embedded projects</p>
+      <h1 class="hero-title reveal">
+        Hello, I'm<br><span class="glow-text">Muhammadqodir</span> <span class="wave">👋</span>
+      </h1>
+      <div class="hero-role reveal">
+        <span class="prompt-caret">&gt;</span>
+        <span id="typedRole" class="typed-role"></span><span class="cursor-blink">|</span>
+      </div>
+      <p class="hero-desc reveal">
+        Men aqlli robotlar va elektron tizimlar quraman — g'oyadan PCB gacha, koddan hayotga.
+      </p>
+      <div class="hero-actions reveal">
+        <a href="#projects" class="btn btn-primary">
+          My Projects
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+      <div class="hero-stats reveal">
+        <div class="hstat"><span class="hstat-num" data-count="15">0</span><span class="hstat-label">Projects</span></div>
+        <div class="hstat"><span class="hstat-num" data-count="6">0</span><span class="hstat-label">Technologies</span></div>
+        <div class="hstat"><span class="hstat-num" data-count="2">0</span><span class="hstat-label">Years building</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="orbit-frame">
+        <svg viewBox="0 0 400 400" class="chip-art">
+          <defs>
+            <radialGradient id="chipGlow" cx="50%" cy="50%" r="50%">
+              <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.35"/>
+              <stop offset="100%" stop-color="var(--accent)" stop-opacity="0"/>
+            </radialGradient>
+          </defs>
+          <circle cx="200" cy="200" r="190" fill="url(#chipGlow)"/>
+          <g class="rotating-ring">
+            <circle cx="200" cy="200" r="150" fill="none" stroke="var(--accent)" stroke-opacity="0.25" stroke-width="1" stroke-dasharray="2 8"/>
+          </g>
+          <g class="rotating-ring-rev">
+            <circle cx="200" cy="200" r="120" fill="none" stroke="var(--accent-2)" stroke-opacity="0.3" stroke-width="1" stroke-dasharray="1 6"/>
+          </g>
+          <rect x="150" y="150" width="100" height="100" rx="8" fill="var(--surface)" stroke="var(--accent)" stroke-width="1.5"/>
+          <text x="200" y="207" text-anchor="middle" class="chip-label">ESP32</text>
+          <g class="chip-pins" stroke="var(--accent)" stroke-width="1.5" opacity="0.8">
+            <path d="M170 150V125M190 150V125M210 150V125M230 150V125"/>
+            <path d="M170 250V275M190 250V275M210 250V275M230 250V275"/>
+            <path d="M150 170H125M150 190H125M150 210H125M150 230H125"/>
+            <path d="M250 170H275M250 190H275M250 210H275M250 230H275"/>
+          </g>
+          <circle class="pulse-dot" cx="200" cy="50" r="3" fill="var(--accent)">
+            <animateMotion dur="6s" repeatCount="indefinite" path="M0,0 A150,150 0 1,1 -0.1,0 Z" />
+          </circle>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <a href="#about" class="scroll-cue" aria-label="Scroll down">
+    <span>scroll</span>
+    <div class="scroll-line"><div class="scroll-dot"></div></div>
+  </a>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="about">
+  <div class="section-head">
+    <p class="section-eyebrow reveal">01 — About</p>
+    <h2 class="section-title reveal">Loyihalar orqasidagi <span class="accent">muhandis</span></h2>
+  </div>
+
+  <div class="about-grid">
+    <div class="about-text reveal">
+      <p>Men robotics, programming va AI sohalariga qiziqaman. Arduino, ESP32, Python, OpenCV va boshqa texnologiyalar yordamida aqlli robotlar va turli elektron loyihalar yarataman.</p>
+      <p>Har bir loyiha — bu sensordan algoritmgacha, sxemadan kodgacha bo'lgan yaxlit tizim. Men g'oyani ishlaydigan prototipga aylantirishni yaxshi ko'raman.</p>
+      <div class="about-tags">
+        <span>Robotics</span><span>Embedded Systems</span><span>Computer Vision</span><span>IoT</span>
+      </div>
+    </div>
+
+    <div class="skills-grid reveal">
+      <div class="skill-hex" data-level="88">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16v16H4z"/><path d="M8 8h2v2H8zM14 8h2v2h-2zM8 14h2v2H8zM14 14h2v2h-2z"/></svg></div>
+        <span class="hex-name">Arduino</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="90">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="3"/><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/></svg></div>
+        <span class="hex-name">ESP32</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="92">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 3c-3 2-3 5-3 5s2 1 3 1 3-1 3-1-0-3-3-5z"/><path d="M12 22c3-2 3-5 3-5s-2-1-3-1-3 1-3 1 0 3 3 5z"/><path d="M3 12c2-3 5-3 5-3s1 2 1 3-1 3-1 3-3 0-5-3z"/><path d="M22 12c-2 3-5 3-5 3s-1-2-1-3 1-3 1-3 3 0 5 3z"/></svg></div>
+        <span class="hex-name">Python</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="75">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 8l-4 4 4 4M18 8l4 4-4 4M14 4l-4 16"/></svg></div>
+        <span class="hex-name">C++</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="80">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h16M4 18h10"/></svg></div>
+        <span class="hex-name">HTML/CSS/JS</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="85">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="9" cy="12" r="2.5"/><path d="M15 9l1.5 1.5L15 12"/></svg></div>
+        <span class="hex-name">OpenCV</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="78">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="2"/><ellipse cx="12" cy="12" rx="10" ry="4.2"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4.2" transform="rotate(120 12 12)"/></svg></div>
+        <span class="hex-name">AI / ML</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="70">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 7h8M8 11h8M8 15h5"/></svg></div>
+        <span class="hex-name">Flutter/Dart</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+      <div class="skill-hex" data-level="82">
+        <div class="hex-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2 3 7v10l9 5 9-5V7z"/><path d="M3 7l9 5 9-5M12 12v10"/></svg></div>
+        <span class="hex-name">3D Printing</span>
+        <div class="hex-bar"><div class="hex-fill"></div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="projects" id="projects">
+  <div class="section-head">
+    <p class="section-eyebrow reveal">02 — Work</p>
+    <h2 class="section-title reveal">Tanlangan <span class="accent">loyihalar</span></h2>
+  </div>
+
+  <div class="project-filters reveal" id="projectFilters">
+    <button class="filter-btn active" data-filter="all">All</button>
+    <button class="filter-btn" data-filter="Python">Python</button>
+    <button class="filter-btn" data-filter="ESP32">ESP32</button>
+    <button class="filter-btn" data-filter="Arduino">Arduino</button>
+    <button class="filter-btn" data-filter="AI">AI</button>
+  </div>
+
+  <div class="project-grid" id="projectGrid">
+    <!-- injected by script.js from projects.json -->
+  </div>
+</section>
+
+<!-- ============ JOURNEY / EXPERIENCE ============ -->
+<section class="journey" id="journey">
+  <div class="section-head">
+    <p class="section-eyebrow reveal">03 — Path</p>
+    <h2 class="section-title reveal">Rivojlanish <span class="accent">yo'lim</span></h2>
+  </div>
+
+  <div class="timeline">
+    <div class="timeline-line" aria-hidden="true"></div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-marker">01</div>
+      <div class="timeline-card">
+        <h3>Electronics asoslari</h3>
+        <p>Robotics va electronics dunyosiga birinchi qadamlar — sxemalar, sensorlar va mikrokontrollerlar bilan tanishuv.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-marker">02</div>
+      <div class="timeline-card">
+        <h3>Arduino loyihalari</h3>
+        <p>Arduino platformasida birinchi ishlaydigan qurilmalar va avtomatlashtirilgan tizimlarni yaratish.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-marker">03</div>
+      <div class="timeline-card">
+        <h3>ESP32 &amp; IoT</h3>
+        <p>WiFi-ga ulangan aqlli qurilmalar, masofadan boshqarish va IoT tizimlarini loyihalash.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-marker">04</div>
+      <div class="timeline-card">
+        <h3>Python &amp; OpenCV</h3>
+        <p>Dasturlash chuqurlashtirildi — computer vision algoritmlari va real-time tasvirni qayta ishlash.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-marker">05</div>
+      <div class="timeline-card">
+        <h3>AI &amp; Computer Vision</h3>
+        <p>Sun'iy intellekt modellarini robotik tizimlarga integratsiya qilish, obyekt aniqlash va kuzatish.</p>
+      </div>
+    </div>
+
+    <div class="timeline-item reveal">
+      <div class="timeline-marker">06</div>
+      <div class="timeline-card">
+        <h3>Robotlar &amp; katta loyihalar</h3>
+        <p>Murakkab robotik tizimlar va startup darajasidagi loyihalar ustida ishlash.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GITHUB ============ -->
+<section class="github-section" id="github">
+  <div class="section-head">
+    <p class="section-eyebrow reveal">04 — Open Source</p>
+    <h2 class="section-title reveal">GitHub <span class="accent">activity</span></h2>
+  </div>
+
+  <div class="github-panel reveal">
+    <div class="github-profile">
+      <div class="gh-avatar" id="ghAvatarWrap">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.26 9.27 7.77 10.77.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.26-1.68-1.26-1.68-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.11 0 1.52-.01 2.75-.01 3.12 0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+      </div>
+      <div class="gh-info">
+        <h3 id="ghName">Muhammadqodir Moydinov</h3>
+        <p id="ghUsername">@your-github-username</p>
+        <a href="#" id="ghProfileLink" class="btn btn-outline btn-sm" target="_blank" rel="noopener">View Profile</a>
+      </div>
+    </div>
+
+    <div class="gh-stats-grid" id="ghStatsGrid">
+      <div class="gh-stat"><span class="gh-stat-num" id="ghRepos">—</span><span class="gh-stat-label">Repositories</span></div>
+      <div class="gh-stat"><span class="gh-stat-num" id="ghFollowers">—</span><span class="gh-stat-label">Followers</span></div>
+      <div class="gh-stat"><span class="gh-stat-num" id="ghFollowing">—</span><span class="gh-stat-label">Following</span></div>
+      <div class="gh-stat"><span class="gh-stat-num" id="ghGists">—</span><span class="gh-stat-label">Gists</span></div>
+    </div>
+
+    <div class="gh-repos">
+      <p class="gh-repos-title">Latest repositories</p>
+      <div id="ghRepoList" class="gh-repo-list">
+        <div class="gh-repo-placeholder">GitHub username <code>script.js</code> faylida sozlanadi — ulanganda so'nggi repolar shu yerda chiqadi.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="contact" id="contact">
+  <div class="section-head">
+    <p class="section-eyebrow reveal">05 — Contact</p>
+    <h2 class="section-title reveal">Keling, <span class="accent">bog'lanamiz</span></h2>
+  </div>
+
+  <div class="contact-grid">
+    <div class="contact-info reveal">
+      <p class="contact-lead">Yangi loyiha, hamkorlik yoki savolingiz bormi? Xabar qoldiring — imkon qadar tez javob beraman.</p>
+      <div class="contact-socials">
+        <a href="#" class="social-icon" aria-label="GitHub" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 5.02 3.26 9.27 7.77 10.77.57.1.78-.25.78-.55 0-.27-.01-1.16-.02-2.1-3.16.69-3.83-1.34-3.83-1.34-.52-1.32-1.26-1.68-1.26-1.68-1.03-.7.08-.69.08-.69 1.14.08 1.74 1.17 1.74 1.17 1.01 1.73 2.65 1.23 3.3.94.1-.73.4-1.23.72-1.51-2.52-.29-5.17-1.26-5.17-5.6 0-1.24.44-2.25 1.17-3.04-.12-.29-.51-1.45.11-3.02 0 0 .96-.31 3.14 1.16.91-.25 1.89-.38 2.86-.38.97 0 1.95.13 2.86.38 2.18-1.47 3.14-1.16 3.14-1.16.62 1.57.23 2.73.11 3.02.73.79 1.17 1.8 1.17 3.04 0 4.35-2.65 5.31-5.18 5.59.41.35.77 1.04.77 2.11 0 1.52-.01 2.75-.01 3.12 0 .3.2.66.79.55A11.26 11.26 0 0 0 23.25 11.75C23.25 5.48 18.27.5 12 .5z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Telegram" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M21.9 4.3 18.6 20c-.25 1.1-.9 1.4-1.85.9l-5.1-3.75-2.46 2.36c-.27.27-.5.5-1.02.5l.36-5.16 9.4-8.5c.4-.37-.09-.57-.63-.2L6.2 13l-5-1.56c-1.1-.34-1.12-1.1.23-1.63L20.5 3.1c.9-.34 1.7.2 1.4 1.2z"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Instagram" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1"/></svg>
+        </a>
+        <a href="#" class="social-icon" aria-label="Email" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <form class="contact-form reveal" id="contactForm" novalidate>
+      <div class="form-row">
+        <div class="form-group">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" placeholder="Ismingiz" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" placeholder="you@example.com" required>
+        </div>
+      </div>
+      <div class="form-group">
+        <label for="subject">Subject</label>
+        <input type="text" id="subject" name="subject" placeholder="Mavzu" required>
+      </div>
+      <div class="form-group">
+        <label for="message">Message</label>
+        <textarea id="message" name="message" rows="5" placeholder="Xabaringiz..." required></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary form-submit" id="submitBtn">
+        <span class="btn-text">Send Message</span>
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M1 8h12M9 3l5 5-5 5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <p class="form-status" id="formStatus" role="status"></p>
+    </form>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div class="footer-logo">
+      <span class="logo-hex">MM</span>
+      <span>Moydinov<span class="accent">.</span></span>
+    </div>
+    <p class="footer-copy">© 2026 Muhammadqodir Moydinov. All Rights Reserved.</p>
+    <a href="#home" class="footer-top" aria-label="Back to top">↑ Top</a>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
